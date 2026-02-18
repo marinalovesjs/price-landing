@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <meta charset="UTF-8">
+  <title>Price component</title>
+<link rel="stylesheet" href="style.css">
+<body>
+ 
+
+  <header class="hero">
+  <div class="hero__content">
+    <h1 class="hero__title">Учусь фронтенду на практике</h1>
+    <p class="hero__description">
+      Собираю компоненты: цена, формы, социальные иконки — и делаю адаптив.
+    </p>
+
+    <div class="hero__actions">
+      <a class="hero__button" href="#subscribe">Начать</a>
+      <a class="hero__link" href="#social">Мы в соцсетях</a>
+    </div>
+    </div> <!-- ✅ закрыли .hero__content -->
+  </header>
+<section class="about" id="about">
+  <div class="about__container">
+    <h2 class="about__title">О продукте</h2>
+
+    <p class="about__text">
+      Этот проект — практическая платформа для изучения фронтенд-разработки.
+      Я собираю интерфейс из отдельных компонентов и учусь мыслить структурно.
+    </p>
+
+    <p class="about__text">
+      Каждый блок — это самостоятельный компонент: его можно переиспользовать,
+      менять и улучшать без переписывания всей страницы.
+    </p>
+
+    <ul class="about__list">
+      <li class="about__item">Компонентный подход</li>
+      <li class="about__item">Чистая HTML-структура</li>
+      <li class="about__item">Flexbox и адаптивность</li>
+      <li class="about__item">Подготовка к реальным проектам</li>
+    </ul>
+  </div>
+</section>
+<section class="features" id="features">
+  <div class="features__container">
+    <h2 class="features__title">Особенности</h2>
+
+    <ul class="features__list">
+      <li class="features__item">
+        <div class="features__icon" aria-hidden="true">⚙️</div>
+        <h3 class="features__item-title">Компонентный подход</h3>
+        <p class="features__item-text">
+          Собираю интерфейс из независимых блоков, которые легко переиспользовать.
+        </p>
+      </li>
+
+      <li class="features__item">
+        <div class="features__icon" aria-hidden="true">📱</div>
+        <h3 class="features__item-title">Адаптивность</h3>
+        <p class="features__item-text">
+          Верстаю так, чтобы всё выглядело аккуратно на телефоне и на компьютере.
+        </p>
+      </li>
+
+      <li class="features__item">
+        <div class="features__icon" aria-hidden="true">🧼</div>
+        <h3 class="features__item-title">Чистая структура</h3>
+        <p class="features__item-text">
+          Использую понятные классы и разделяю ответственность HTML и CSS.
+        </p>
+      </li>
+
+      <li class="features__item">
+        <div class="features__icon" aria-hidden="true">🚀</div>
+        <h3 class="features__item-title">Рост через практику</h3>
+        <p class="features__item-text">
+          Каждый блок — это маленький проект, который прокачивает навыки.
+        </p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="screens">
+  <div class="screens__container">
+    <h2 class="screens__title">Скриншоты</h2>
+    <p class="screens__subtitle">Показываю несколько экранов интерфейса, который собираю из компонентов.</p>
+
+    <ul class="screens__list">
+      <li class="screens__item">
+     <img class="screens__img" src="./img/screen-1.jpg" alt="Скриншот: главный экран" loading="lazy">
+<img class="screens__img" src="./img/screen-2.jpg" alt="Скриншот: компоненты" loading="lazy">
+<img class="screens__img" src="./img/screen-3.jpg" alt="Скриншот: форма подписки" loading="lazy">
+
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="pricing" id="pricing">
+  <div class="pricing__container">
+    <h2 class="pricing__title">Тарифы</h2>
+
+    <div class="pricing__grid">
+
+      <div class="pricing__card">
+        <h3 class="pricing__plan">Start</h3>
+        <div class="pricing__price">$19</div>
+        <ul class="pricing__list">
+          <li>1 проект</li>
+          <li>Базовая поддержка</li>
+          <li>Доступ к шаблонам</li>
+        </ul>
+        <button class="pricing__btn">Выбрать</button>
+      </div>
+
+      <div class="pricing__card pricing__card--featured">
+        <div class="pricing__badge">Популярный</div>
+        <h3 class="pricing__plan">Pro</h3>
+        <div class="pricing__price">$39</div>
+        <ul class="pricing__list">
+          <li>10 проектов</li>
+          <li>Поддержка 24/7</li>
+          <li>Аналитика</li>
+          <li>Приоритетные обновления</li>
+        </ul>
+        <button class="pricing__btn pricing__btn--primary">Выбрать</button>
+      </div>
+
+      <div class="pricing__card">
+        <h3 class="pricing__plan">Team</h3>
+        <div class="pricing__price">$79</div>
+        <ul class="pricing__list">
+          <li>Неограниченно проектов</li>
+          <li>Командные роли</li>
+          <li>Интеграции</li>
+        </ul>
+        <button class="pricing__btn">Выбрать</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="reviews__container">
+    <h2 class="reviews__title">Отзывы</h2>
+    <p class="reviews__lead">
+      Несколько мнений о проекте и подходе к вёрстке компонентов.
+    </p>
+
+    <ul class="reviews__list">
+      <li class="reviews__item">
+        <article class="reviews__card">
+         <div class="reviews__head">
+  <div class="reviews__avatar" aria-hidden="true"></div>
+
+  <div class="reviews__meta">
+    <h3 class="reviews__name">Марина</h3>
+    <p class="reviews__role">Начинающий фронтенд</p>
+  </div>
+
+  <div class="reviews__rating" role="img" aria-label="Рейтинг 5 из 5">
+    <span class="reviews__star" aria-hidden="true"></span>
+    <span class="reviews__star" aria-hidden="true"></span>
+    <span class="reviews__star" aria-hidden="true"></span>
+    <span class="reviews__star" aria-hidden="true"></span>
+    <span class="reviews__star" aria-hidden="true"></span>
+  </div>
+</div>
+          <p class="reviews__text">
+            Очень нравится, что все блоки собраны как компоненты. Можно менять, улучшать и не бояться сломать
+            страницу целиком.
+          </p>
+
+          <p class="reviews__date">05.02.2026</p>
+        </article>
+      </li>
+
+      <li class="reviews__item">
+        <article class="reviews__card">
+          <div class="reviews__head">
+            <div class="reviews__avatar" aria-hidden="true"></div>
+            <div class="reviews__meta">
+              <h3 class="reviews__name">Станислав</h3>
+              <p class="reviews__role">Пользователь</p>
+            </div>
+
+            <div class="reviews__rating" role="img" aria-label="Рейтинг 4 из 5">
+              <span class="reviews__star" aria-hidden="true">★</span>
+              <span class="reviews__star" aria-hidden="true">★</span>
+              <span class="reviews__star" aria-hidden="true">★</span>
+              <span class="reviews__star" aria-hidden="true">★</span>
+              <span class="reviews__star reviews__star--muted" aria-hidden="true">★</span>
+            </div>
+          </div>
+
+          <p class="reviews__text">
+            Секция выглядит аккуратно и читается легко. Особенно понравилась сетка карточек и одинаковые отступы —
+            сразу ощущение “как в настоящем продукте”.
+          </p>
+
+          <p class="reviews__date">04.02.2026</p>
+        </article>
+      </li>
+
+   <li class="reviews__item">
+  <article class="reviews__card">
+    <div class="reviews__head">
+
+      <div class="reviews__avatar" aria-hidden="true"></div>
+
+      <div class="reviews__meta">
+        <h3 class="reviews__name">Карина</h3>
+        <p class="reviews__role">Тестировщик настроения</p>
+      </div>
+
+      <div class="reviews__rating" role="img" aria-label="Рейтинг 5 из 5">
+        <span class="reviews__star" aria-hidden="true"></span>
+        <span class="reviews__star" aria-hidden="true"></span>
+        <span class="reviews__star" aria-hidden="true"></span>
+        <span class="reviews__star" aria-hidden="true"></span>
+        <span class="reviews__star" aria-hidden="true"></span>
+      </div>
+
+    </div>
+
+    <p class="reviews__text">
+      Кнопки красивые, карточки «как в приложении». Всё выглядит аккуратно и понятно.
+    </p>
+
+    <p class="reviews__date">03.02.2026</p>
+  </article>
+</li>
+
+    </ul>
+  </div>
+</section>
+  <div class="hero__visual" aria-hidden="true">
+    <div class="hero__card">
+      <div class="hero__card-title">Тариф</div>
+      <div class="hero__card-price">2 490 ₽ / год</div>
+      <div class="hero__card-note">-30% до конца недели</div>
+    </div>
+  </div>
+ <!-- PRICE -->
+<section class="section" id="price">
+  <div class="container">
+    <h2 class="section__title">Цена</h2>
+    <div class="price">
+      <div class="price__old">3 990 ₽</div>
+      <span class="price__value">2 490</span>
+      <span class="price__currency">₽</span>
+      <span class="price__period">/ год</span>
+    </div>
+  </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<section class="section" id="subscribe">
+  <div class="container">
+    <h2 class="section__title">Форма подписки</h2>
+
+    <form class="form" action="#" method="post">
+      <label class="form__field">
+        <span class="form__label">Имя</span>
+        <input class="form__input" type="text" name="name" required>
+      </label>
+
+      <label class="form__field">
+        <span class="form__label">Email</span>
+        <input class="form__input" type="email" name="email" required>
+      </label>
+
+      <button class="form__button" type="submit">Подписаться</button>
+    </form>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="section" id="social">
+  <div class="container">
+    <h2 class="section__title">Мы в соцсетях</h2>
+
+    <div class="social">
+      <a class="social__link" href="#" aria-label="Telegram">TG</a>
+      <a class="social__link social__link--active" href="#" aria-label="VK">VK</a>
+      <a class="social__link" href="#" aria-label="YouTube">YT</a>
+      <a class="social__link" href="#" aria-label="Instagram">IG</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="contacts">
+
+  <div class="footer__container">
+
+    <div class="footer__brand">
+      <h3 class="footer__title">Frontend Practice</h3>
+      <p class="footer__text">
+        Собираю интерфейсы из компонентов и прокачиваю адаптивную вёрстку.
+      </p>
+
+      <div class="footer__contacts">
+        <a class="footer__contact" href="mailto:marina@example.com">
+          marina@example.com
+        </a>
+        <a class="footer__contact" href="tel:+10000000000">
+          +1 (000) 000-00-00
+        </a>
+      </div>
+    </div>
+
+    <nav class="footer__nav">
+    <a href="#about">О продукте</a>
+<a href="#features">Особенности</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contacts">Контакты</a>
+    </nav>
+<div class="footer__social">
+  <a href="#" class="footer__social-link">TG</a>
+  <a href="#" class="footer__social-link">VK</a>
+  <a href="#" class="footer__social-link">YT</a>
+  <a href="#" class="footer__social-link">IG</a>
+</div>
+
+
+  </div>
+  <div class="footer__bottom">
+    © 2026 Марина. Все права защищены.
+  </div>
+
+</footer>
+</body>
+</html>
+
